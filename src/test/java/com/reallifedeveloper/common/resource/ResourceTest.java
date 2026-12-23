@@ -119,7 +119,7 @@ public class ResourceTest {
         assertTrue(strings.isEmpty(), "List should be empty");
     }
 
-    private static class TestResource extends BaseResource {
+    private static final class TestResource extends BaseResource {
 
     }
 

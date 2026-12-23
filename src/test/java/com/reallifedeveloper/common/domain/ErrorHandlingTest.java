@@ -143,30 +143,14 @@ public class ErrorHandlingTest {
 
     private static void testCheckNull(String messageTemplate, String expectedMessage, Object... args) {
         Executable checkNullCall = switch (args.length) {
-        case 1 -> {
-            yield () -> checkNull(messageTemplate, args[0]);
-        }
-        case 2 -> {
-            yield () -> checkNull(messageTemplate, args[0], args[1]);
-        }
-        case 3 -> {
-            yield () -> checkNull(messageTemplate, args[0], args[1], args[2]);
-        }
-        case 4 -> {
-            yield () -> checkNull(messageTemplate, args[0], args[1], args[2], args[3]);
-        }
-        case 5 -> {
-            yield () -> checkNull(messageTemplate, args[0], args[1], args[2], args[3], args[4]);
-        }
-        case 6 -> {
-            yield () -> checkNull(messageTemplate, args[0], args[1], args[2], args[3], args[4], args[5]);
-        }
-        case 7 -> {
-            yield () -> checkNull(messageTemplate, args[0], args[1], args[2], args[3], args[4], args[5], args[6]);
-        }
-        case 8 -> {
-            yield () -> checkNull(messageTemplate, args[0], args[1], args[2], args[3], args[4], args[5], args[6], args[7]);
-        }
+        case 1 -> () -> checkNull(messageTemplate, args[0]);
+        case 2 -> () -> checkNull(messageTemplate, args[0], args[1]);
+        case 3 -> () -> checkNull(messageTemplate, args[0], args[1], args[2]);
+        case 4 -> () -> checkNull(messageTemplate, args[0], args[1], args[2], args[3]);
+        case 5 -> () -> checkNull(messageTemplate, args[0], args[1], args[2], args[3], args[4]);
+        case 6 -> () -> checkNull(messageTemplate, args[0], args[1], args[2], args[3], args[4], args[5]);
+        case 7 -> () -> checkNull(messageTemplate, args[0], args[1], args[2], args[3], args[4], args[5], args[6]);
+        case 8 -> () -> checkNull(messageTemplate, args[0], args[1], args[2], args[3], args[4], args[5], args[6], args[7]);
         default -> throw new IllegalStateException("Unexepcted number of argumets: " + args.length);
         };
 

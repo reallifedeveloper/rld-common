@@ -175,7 +175,7 @@ public class ThreadLocalDomainEventPublisherTest {
 
     /**
      * A {@code DomainEventSubscriber} that tries to call
-     * {@link ThreadLocalDomainEventPublisher#subscribe(DomainEventSubscriber) which is not allowed.
+     * {@link ThreadLocalDomainEventPublisher#subscribe(DomainEventSubscriber)} which is not allowed.
      */
     static class SubscribingSubscriber implements DomainEventSubscriber<DomainEvent> {
 

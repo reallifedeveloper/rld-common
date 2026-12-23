@@ -57,7 +57,7 @@ public class JpaRepositoryTest {
         void interfaceMethodWithoutQueryString();
     }
 
-    private static class JpaTestRepository extends BaseJpaRepository implements TestRepository {
+    private static final class JpaTestRepository extends BaseJpaRepository implements TestRepository {
 
         @Override
         @Query("foo")
